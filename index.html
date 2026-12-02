@@ -829,7 +829,8 @@
           technical bets shaping the next decade. No filler. No noise.
         </p>
         <form class="signup-form" onsubmit="handleSignup(event)">
-          <input type="email" placeholder="you@firm.email" required />
+          <input type="email" name="email" placeholder="you@firm.email" required autocomplete="email" />
+          <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" />
           <button type="submit" class="btn-primary">
             Join the Syndicate →
           </button>
@@ -1023,20 +1024,44 @@
   </footer>
 
   <script>
+    // Lead capture: same intake as every other door (Supabase lead function, Telegram ping, sheet mirror).
+    var LEAD_ENDPOINT = "https://cbmbvxbrmzlfkqtqqwbp.supabase.co/functions/v1/lead";
+    var UTM = ["utm_source","utm_medium","utm_campaign","utm_content","utm_term"];
+    (function firstTouch(){
+      try {
+        var q = new URLSearchParams(location.search), ft = JSON.parse(localStorage.getItem("fs_ft") || "null");
+        if (!ft) {
+          ft = { id: Math.random().toString(36).slice(2) + Date.now().toString(36), landed: new Date().toISOString(),
+                 source: q.get("utm_source") || (document.referrer ? new URL(document.referrer).hostname : "direct"), utm: {} };
+          UTM.forEach(function(k){ if (q.get(k)) ft.utm[k] = q.get(k); });
+          localStorage.setItem("fs_ft", JSON.stringify(ft));
+        }
+        window.__fsft = ft;
+      } catch (e) { window.__fsft = { id: "", landed: "", source: "direct", utm: {} }; }
+    })();
     function handleSignup(e) {
       e.preventDefault();
-      const input = e.target.querySelector('input[type="email"]');
-      const btn = e.target.querySelector('button');
-      const email = input.value;
-      btn.textContent = 'Subscribed ✓';
-      btn.style.background = '#0A8A3A';
-      input.value = '';
-      input.placeholder = 'You are on the list.';
-      setTimeout(() => {
-        btn.textContent = 'Join the Newsletter →';
-        btn.style.background = '';
-        input.placeholder = 'you@firm.email';
-      }, 4000);
+      var form = e.target, input = form.querySelector('input[type="email"]'), btn = form.querySelector('button');
+      var ft = window.__fsft || { utm: {} }, q = new URLSearchParams(location.search);
+      var d = new URLSearchParams();
+      d.set("email", input.value.trim());
+      d.set("website", (form.querySelector('input[name="website"]') || {}).value || "");
+      d.set("route", "other"); d.set("source", "frontier-syndicate"); d.set("page", location.pathname);
+      UTM.forEach(function(k){ var v = q.get(k) || ft.utm[k]; if (v) d.set(k, v); });
+      if (ft.id) { d.set("ft_id", ft.id); d.set("ft_source", ft.source); d.set("ft_landed_at", ft.landed); }
+      btn.disabled = true; btn.textContent = "Joining…";
+      fetch(LEAD_ENDPOINT, { method: "POST", body: d })
+        .then(function(r){ return r.json().catch(function(){ return { ok: r.ok }; }); })
+        .catch(function(){ return { ok: false }; })
+        .then(function(j){
+          btn.disabled = false;
+          if (j && j.ok) {
+            btn.textContent = "You are in ✓"; btn.style.background = "#0A8A3A";
+            input.value = ""; input.placeholder = "You are on the list.";
+          } else {
+            btn.textContent = "Try again →"; input.focus();
+          }
+        });
     }
   </script>
 
