@@ -34,6 +34,11 @@
       "source": "/dm",
       "destination": "/?utm_source=instagram&utm_medium=dm&utm_campaign=syndicate_launch",
       "permanent": false
+    },
+    {
+      "source": "/build",
+      "destination": "/?utm_source=instagram&utm_medium=bio&utm_content=personal_ig&utm_campaign=syndicate_launch",
+      "permanent": false
     }
   ]
 }
