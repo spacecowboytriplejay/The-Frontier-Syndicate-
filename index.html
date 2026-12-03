@@ -3,8 +3,44 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Frontier Signals // Intelligence from the Edge</title>
-  <meta name="description" content="A private intelligence network for frontier builders, allocators, and deal-makers. Weekly signals on AI, private equity, deep tech, and the infrastructure defining the next cycle." />
+  <title>The Frontier Syndicate by Jean Jacques Janse van Rensburg</title>
+  <meta name="description" content="The Frontier Syndicate by Jean Jacques Janse van Rensburg: a curated community for frontier builders working across AI, infrastructure, energy and capital. Membership by application." />
+  <meta name="author" content="Jean Jacques Janse van Rensburg" />
+  <link rel="canonical" href="https://www.frontiersyndicate.co/" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta name="theme-color" content="#0A0A0A" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="The Frontier Syndicate" />
+  <meta property="og:title" content="The Frontier Syndicate by Jean Jacques Janse van Rensburg" />
+  <meta property="og:description" content="A curated community for frontier builders. Membership by application." />
+  <meta property="og:url" content="https://www.frontiersyndicate.co/" />
+  <meta property="og:image" content="https://www.frontiersyndicate.co/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The Frontier Syndicate by Jean Jacques Janse van Rensburg" />
+  <meta name="twitter:description" content="A curated community for frontier builders. Membership by application." />
+  <meta name="twitter:image" content="https://www.frontiersyndicate.co/og.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "The Frontier Syndicate",
+    "url": "https://www.frontiersyndicate.co/",
+    "logo": "https://www.frontiersyndicate.co/apple-touch-icon.png",
+    "description": "A curated community for frontier builders working across AI, infrastructure, energy and capital.",
+    "founder": {
+      "@type": "Person",
+      "name": "Jean Jacques Janse van Rensburg",
+      "url": "https://www.jeanjacquesjansevanrensburg.com/",
+      "jobTitle": "Founder, SelfBuiltSystems",
+      "knowsAbout": ["Artificial intelligence", "Physical AI", "Private equity", "Energy infrastructure"],
+      "sameAs": ["https://www.jeanjacquesjansevanrensburg.com/", "https://www.selfbuiltsystems.com/"]
+    }
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
@@ -251,6 +287,50 @@
 
     .signup-form input:focus { border-color: var(--accent); }
     .signup-form input::placeholder { color: #AAAAAA; }
+
+    .signup-form select {
+      width: 100%;
+      padding: 11px 36px 11px 14px;
+      border: 1px solid var(--rule);
+      background: var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23888880'/%3E%3C/svg%3E") no-repeat right 14px center;
+      font-family: var(--font-body);
+      font-size: 14px;
+      color: var(--ink);
+      outline: none;
+      appearance: none;
+      -webkit-appearance: none;
+      border-radius: 0;
+      transition: border-color 0.15s;
+    }
+    .signup-form select:focus { border-color: var(--accent); }
+    .signup-form select:invalid { color: #AAAAAA; }
+    .signup-form option { color: #0A0A0A; }
+    .signup-form .field-error { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.04em; color: #FF6B6B; min-height: 14px; }
+    .btn-primary:disabled { opacity: 0.6; cursor: wait; }
+
+    .signup-success { display: none; }
+    .signup-success.on { display: block; }
+    .signup-success h3 {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 22px;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+    .signup-success p { font-size: 13px; color: var(--muted); line-height: 1.55; margin-bottom: 16px; }
+    .signup-success a.btn-primary { text-decoration: none; }
+
+    .hero-by {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: -4px 0 18px;
+    }
+    .hero-by a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--accent); }
+    .hero-by a:hover { color: var(--accent); }
 
     .btn-primary {
       width: 100%;
@@ -797,11 +877,11 @@
   <!-- NAV -->
   <nav>
     <div class="nav-logo">
-      <div class="nav-logo-icon">F</div>
+      <img class="nav-logo-icon" src="/favicon.svg" alt="" width="28" height="28" style="padding:0;background:none;" />
       <span>The Frontier Syndicate</span>
     </div>
     <ul class="nav-links">
-      <li><a href="#newsletter">Newsletter</a></li>
+      <li><a href="#apply">Apply</a></li>
       <li><a href="#intelligence">Intelligence</a></li>
       <li><a href="#network">Network</a></li>
       <li><a href="#sectors">Sectors</a></li>
@@ -813,6 +893,7 @@
     <div class="hero-left">
       <div class="hero-eyebrow">F/01 · By invitation. At the frontier.</div>
       <h1>The Frontier //<br /><em>Syndicate.</em></h1>
+      <p class="hero-by">by <a href="https://www.jeanjacquesjansevanrensburg.com/">Jean Jacques Janse van Rensburg</a></p>
       <p class="hero-sub">
         A private intelligence syndicate for frontier builders, allocators, and deal-makers.
         Weekly signals on AI systems, private equity, deep tech, and the infrastructure
@@ -821,21 +902,54 @@
       <p class="hero-meta">Powered by Selfbuiltsystems &amp; LNCELOT Intelligence</p>
     </div>
     <div class="hero-right">
-      <div class="signup-card" id="newsletter">
-        <div class="signup-card-label">[Step 01] Subscribe</div>
-        <h2>Join the <em>Syndicate.</em></h2>
-        <p class="signup-card-desc">
-          A once-a-week intelligence brief on the companies, capital, and
-          technical bets shaping the next decade. No filler. No noise.
-        </p>
-        <form class="signup-form" onsubmit="handleSignup(event)">
-          <input type="email" name="email" placeholder="you@firm.email" required autocomplete="email" />
-          <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" />
-          <button type="submit" class="btn-primary">
-            Join the Syndicate →
-          </button>
-        </form>
-        <p class="signup-disclaimer">Unsubscribe anytime. No spam.</p>
+      <div class="signup-card" id="apply">
+        <div class="signup-apply">
+          <div class="signup-card-label">[Step 01] Apply</div>
+          <h2>Request your <em>seat.</em></h2>
+          <p class="signup-card-desc">
+            A curated room for frontier builders. Tell us what you are building.
+            Approved members receive the private group invite.
+          </p>
+          <form class="signup-form" onsubmit="handleSignup(event)" oninput="this.querySelector('.field-error').textContent=''" novalidate>
+            <input type="text" name="name" placeholder="Full name" required autocomplete="name" maxlength="120" />
+            <input type="email" name="email" placeholder="Email" required autocomplete="email" maxlength="320" />
+            <select name="building_type" required aria-label="What are you building?">
+              <option value="" disabled selected>What are you building?</option>
+              <option>Agency or service business</option>
+              <option>E-commerce or product brand</option>
+              <option>Software, SaaS or AI product</option>
+              <option>Content or personal brand</option>
+              <option>Trading or investing</option>
+              <option>Infrastructure, energy or hardware</option>
+              <option>Not building yet, exploring</option>
+            </select>
+            <select name="stage" required aria-label="Where are you at?">
+              <option value="" disabled selected>Where are you at?</option>
+              <option>Idea or pre-revenue</option>
+              <option>Under $10k a month</option>
+              <option>$10k to $100k a month</option>
+              <option>$100k+ a month</option>
+            </select>
+            <input type="text" name="company" placeholder="Company or project, in one line" required maxlength="200" />
+            <input type="text" name="instagram" placeholder="Instagram handle (optional)" maxlength="60" autocomplete="off" />
+            <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" />
+            <div class="field-error" role="alert"></div>
+            <button type="submit" class="btn-primary">
+              Request access →
+            </button>
+          </form>
+          <p class="signup-disclaimer">Every request is reviewed. No spam, ever.</p>
+        </div>
+        <div class="signup-success" role="status">
+          <div class="signup-card-label">[Step 02] Request received</div>
+          <h3>Your seat is reserved.</h3>
+          <p>
+            Open the private group and request entry. Seats are confirmed by hand,
+            so use the same name you applied with.
+          </p>
+          <a class="btn-primary signup-invite" href="#" target="_blank" rel="noopener noreferrer">Open the private group →</a>
+          <p class="signup-disclaimer" style="margin-top:12px;">This invite is tied to your application. Do not share it.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -847,7 +961,7 @@
         <div class="section-label">Newsletter</div>
         <h2>Weekly <em>intelligence</em> from the frontier.</h2>
       </div>
-      <a href="#newsletter" class="section-cta">Join the Syndicate →</a>
+      <a href="#apply" class="section-cta">Apply to join →</a>
     </div>
     <div class="pending-card">
       <div class="pending-tag">[STATUS · ACTIVE]</div>
@@ -883,8 +997,8 @@
           The group operates at the level of the people inside it.
           Entry is by application. Minimum criteria apply.
         </p>
-        <a href="https://t.me/+eiV7rWbkxb44MzRk" target="_blank" rel="noopener noreferrer" class="btn-telegram">
-          Request Access via Telegram →
+        <a href="#apply" class="btn-telegram">
+          Apply for access →
         </a>
         <p class="telegram-access-note">Vetted entry · No bots · No noise</p>
       </div>
@@ -898,7 +1012,7 @@
         <div class="section-label">Intelligence</div>
         <h2>Long-form <em>conversations.</em></h2>
       </div>
-      <a href="https://t.me/+eiV7rWbkxb44MzRk" target="_blank" rel="noopener noreferrer" class="section-cta">⊙ Join on Telegram</a>
+      <a href="#apply" class="section-cta">Apply to join →</a>
     </div>
     <div class="podcast-grid">
       <div class="podcast-content">
@@ -910,7 +1024,7 @@
           sovereign infrastructure. Subscribe on YouTube to catch the first
           transmission the moment it drops.
         </p>
-        <a href="https://t.me/+eiV7rWbkxb44MzRk" target="_blank" rel="noopener noreferrer" class="btn-outline">⊙ Join the Syndicate on Telegram</a>
+        <a href="#apply" class="btn-outline">Apply to join →</a>
       </div>
       <div class="podcast-visual">
         <div class="podcast-globe">
@@ -1010,16 +1124,16 @@
     </div>
     <div class="footer-right">
       <ul class="footer-links">
-        <li><a href="#newsletter">Newsletter</a></li>
+        <li><a href="#apply">Apply</a></li>
         <li><a href="#network">Network</a></li>
         <li><a href="#sectors">Sectors</a></li>
       </ul>
-      <p class="footer-copy">© 2026 · LNCELOT Intelligence</p>
+      <p class="footer-copy">© 2026 · The Frontier Syndicate by Jean Jacques Janse van Rensburg</p>
     </div>
     <div class="footer-powered">
       Powered by <a href="https://selfbuiltsystems.com" target="_blank" rel="noopener noreferrer">Selfbuiltsystems</a>
       &amp;
-      <a href="https://t.me/+eiV7rWbkxb44MzRk" target="_blank" rel="noopener noreferrer">LNCELOT Intelligence</a>
+      <span>LNCELOT Intelligence</span>
     </div>
   </footer>
 
@@ -1041,25 +1155,45 @@
     })();
     function handleSignup(e) {
       e.preventDefault();
-      var form = e.target, input = form.querySelector('input[type="email"]'), btn = form.querySelector('button');
+      var form = e.target, btn = form.querySelector("button"), err = form.querySelector(".field-error");
+      var val = function(n){ var el = form.querySelector('[name="' + n + '"]'); return el ? el.value.trim() : ""; };
+      var name = val("name"), email = val("email"), type = val("building_type"), stage = val("stage"), company = val("company");
+      var ig = val("instagram").replace(/^@+/, "");
+      var problem = !name ? "Add your full name." :
+        !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? "Add a valid email." :
+        !type ? "Choose what you are building." :
+        !stage ? "Choose where you are at." :
+        !company ? "Add your company or project in one line." : "";
+      err.textContent = problem;
+      if (problem) return;
+
       var ft = window.__fsft || { utm: {} }, q = new URLSearchParams(location.search);
       var d = new URLSearchParams();
-      d.set("email", input.value.trim());
-      d.set("website", (form.querySelector('input[name="website"]') || {}).value || "");
-      d.set("route", "other"); d.set("source", "frontier-syndicate"); d.set("page", location.pathname);
+      d.set("name", name); d.set("email", email); d.set("building_type", type);
+      d.set("stage", stage); d.set("company", company);
+      if (ig) d.set("instagram", "@" + ig);
+      d.set("website", val("website"));
+      d.set("route", "syndicate"); d.set("source", "frontier-syndicate"); d.set("page", location.pathname);
       UTM.forEach(function(k){ var v = q.get(k) || ft.utm[k]; if (v) d.set(k, v); });
       if (ft.id) { d.set("ft_id", ft.id); d.set("ft_source", ft.source); d.set("ft_landed_at", ft.landed); }
-      btn.disabled = true; btn.textContent = "Joining…";
+
+      btn.disabled = true; btn.textContent = "Submitting…";
       fetch(LEAD_ENDPOINT, { method: "POST", body: d })
-        .then(function(r){ return r.json().catch(function(){ return { ok: r.ok }; }); })
+        .then(function(r){ return r.json().catch(function(){ return { ok: false }; }); })
         .catch(function(){ return { ok: false }; })
         .then(function(j){
           btn.disabled = false;
-          if (j && j.ok) {
-            btn.textContent = "You are in ✓"; btn.style.background = "#0A8A3A";
-            input.value = ""; input.placeholder = "You are on the list.";
+          if (j && j.ok && j.invite) {
+            var card = document.getElementById("apply");
+            card.querySelector(".signup-apply").style.display = "none";
+            card.querySelector(".signup-invite").href = j.invite;
+            card.querySelector(".signup-success").classList.add("on");
+            card.scrollIntoView({ behavior: "smooth", block: "center" });
+          } else if (j && j.ok) {
+            btn.textContent = "Request received ✓";
           } else {
-            btn.textContent = "Try again →"; input.focus();
+            btn.textContent = "Request access →";
+            err.textContent = "That did not go through. Check your connection and try again.";
           }
         });
     }
