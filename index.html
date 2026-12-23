@@ -2,35 +2,36 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Frontier Syndicate by Jean Jacques Janse van Rensburg</title>
-  <meta name="description" content="The Frontier Syndicate by Jean Jacques Janse van Rensburg: a curated community for frontier builders working across AI, infrastructure, energy and capital. Membership by application." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Riviere Syndicate by Jean Jacques Janse van Rensburg</title>
+  <meta name="description" content="A private syndicate connecting people who build companies with people who fund them. Worldwrights only. Membership by application." />
   <meta name="author" content="Jean Jacques Janse van Rensburg" />
   <link rel="canonical" href="https://www.frontiersyndicate.co/" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-  <meta name="theme-color" content="#0A0A0A" />
+  <meta name="theme-color" content="#E4EAE7" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="The Frontier Syndicate" />
-  <meta property="og:title" content="The Frontier Syndicate by Jean Jacques Janse van Rensburg" />
-  <meta property="og:description" content="A curated community for frontier builders. Membership by application." />
+  <meta property="og:site_name" content="The Riviere Syndicate" />
+  <meta property="og:title" content="The Riviere Syndicate by Jean Jacques Janse van Rensburg" />
+  <meta property="og:description" content="Where people who build companies meet people who fund them. Worldwrights only." />
   <meta property="og:url" content="https://www.frontiersyndicate.co/" />
-  <meta property="og:image" content="https://www.frontiersyndicate.co/og.png" />
+  <meta property="og:image" content="https://www.frontiersyndicate.co/og-riviere.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="The Riviere Syndicate, above a map of a river and the courses it has left behind" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="The Frontier Syndicate by Jean Jacques Janse van Rensburg" />
-  <meta name="twitter:description" content="A curated community for frontier builders. Membership by application." />
-  <meta name="twitter:image" content="https://www.frontiersyndicate.co/og.png" />
+  <meta name="twitter:title" content="The Riviere Syndicate by Jean Jacques Janse van Rensburg" />
+  <meta name="twitter:description" content="Where people who build companies meet people who fund them. Worldwrights only." />
+  <meta name="twitter:image" content="https://www.frontiersyndicate.co/og-riviere.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": "The Frontier Syndicate",
+    "name": "The Riviere Syndicate",
     "url": "https://www.frontiersyndicate.co/",
     "logo": "https://www.frontiersyndicate.co/apple-touch-icon.png",
-    "description": "A curated community for frontier builders working across AI, infrastructure, energy and capital.",
+    "description": "A private syndicate connecting people who build companies with people who fund them.",
     "founder": {
       "@type": "Person",
       "name": "Jean Jacques Janse van Rensburg",
@@ -41,1100 +42,224 @@
     }
   }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/fonts/texturina.woff2" as="font" type="font/woff2" crossorigin />
   <style>
-    /* ─── DESIGN SYSTEM ───────────────────────────────────────────
-       Editorial Intelligence: Bloomberg meets The Economist
-       Background: #F2F2EF warm newsprint
-       Primary: #0A0A0A near-black
-       Accent: #1A56FF electric institutional blue
-       Muted: #6B6B6B secondary text
-       Headlines: Space Grotesk 700
-       Body: Inter 400
-       Labels: Space Mono uppercase
-    ─────────────────────────────────────────────────────────────── */
-
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
+    @font-face { font-family: "Texturina"; src: url("/fonts/texturina.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+    @font-face { font-family: "Instrument Sans"; src: url("/fonts/instrument-sans.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
     :root {
-      --bg: #0A0A0A;
-      --ink: #F0F0EC;
-      --muted: #888880;
-      --accent: #1A56FF;
-      --accent-hover: #3A6FFF;
-      --rule: #1E1E1A;
-      --card-bg: #111110;
-      --white: #F0F0EC;
-      --font-head: 'Space Grotesk', sans-serif;
-      --font-body: 'Inter', sans-serif;
-      --font-mono: 'Space Mono', monospace;
-    }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      background: var(--bg);
-      color: var(--ink);
-      font-family: var(--font-body);
-      font-size: 15px;
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a { color: inherit; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-
-    /* ─── TICKER BAR ─── */
-    .ticker-bar {
-      background: var(--ink);
-      color: #888;
-      font-family: var(--font-mono);
-      font-size: 10px;
-      letter-spacing: 0.08em;
-      padding: 6px 32px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .ticker-bar span { color: #555; }
-    .ticker-bar .ticker-live { color: #1A56FF; }
-
-    /* ─── NAV ─── */
-    nav {
-      border-bottom: 1px solid var(--rule);
-      padding: 0 32px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 56px;
-      background: var(--bg);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    .nav-logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-family: var(--font-head);
-      font-weight: 700;
-      font-size: 15px;
-      letter-spacing: -0.01em;
-    }
-
-    .nav-logo-icon {
-      width: 28px;
-      height: 28px;
-      background: var(--accent);
-      color: var(--white);
-      font-family: var(--font-head);
-      font-weight: 700;
-      font-size: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 4px;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 32px;
-      list-style: none;
-      font-family: var(--font-mono);
-      font-size: 10px;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
-
-    .nav-links a {
-      color: var(--muted);
-      transition: color 0.15s;
-      position: relative;
-    }
-
-    .nav-links a::after {
-      content: '';
-      position: absolute;
-      bottom: -2px;
-      left: 0;
-      width: 0;
-      height: 1px;
-      background: var(--ink);
-      transition: width 0.2s;
-    }
-
-    .nav-links a:hover { color: var(--ink); text-decoration: none; }
-    .nav-links a:hover::after { width: 100%; }
-
-    /* ─── HERO ─── */
-    .hero {
-      border-bottom: 1px solid var(--rule);
-      padding: 64px 32px 56px;
-      display: grid;
-      grid-template-columns: 1fr 380px;
-      gap: 64px;
-      align-items: start;
-    }
-
-    .hero-eyebrow {
-      font-family: var(--font-mono);
-      font-size: 10px;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 20px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .hero-eyebrow::before {
-      content: '';
-      display: inline-block;
-      width: 24px;
-      height: 2px;
-      background: var(--accent);
-    }
-
-    .hero h1 {
-      font-family: var(--font-head);
-      font-weight: 700;
-      font-size: clamp(40px, 5vw, 64px);
-      line-height: 1.05;
-      letter-spacing: -0.03em;
-      color: var(--ink);
-      margin-bottom: 20px;
-    }
-
-    .hero h1 em {
-      font-style: italic;
-      color: var(--accent);
-    }
-
-    .hero-sub {
-      font-size: 15px;
-      color: var(--muted);
-      line-height: 1.65;
-      max-width: 480px;
-      margin-bottom: 28px;
-    }
-
-    .hero-meta {
-      font-family: var(--font-mono);
-      font-size: 10px;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: #AAAAAA;
-    }
-
-    /* ─── SIGNUP CARD ─── */
-    .signup-card {
-      background: var(--white);
-      border: 1px solid var(--rule);
-      padding: 32px;
-    }
-
-    .signup-card-label {
-      font-family: var(--font-mono);
-      font-size: 9px;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 12px;
-    }
-
-    .signup-card h2 {
-      font-family: var(--font-head);
-      font-weight: 700;
-      font-size: 26px;
-      line-height: 1.15;
-      letter-spacing: -0.02em;
-      margin-bottom: 6px;
-    }
-
-    .signup-card h2 em {
-      font-style: italic;
-      font-weight: 400;
-    }
-
-    .signup-card-desc {
-      font-size: 13px;
-      color: var(--muted);
-      line-height: 1.55;
-      margin-bottom: 20px;
-    }
-
-    .signup-form {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .signup-form input {
-      width: 100%;
-      padding: 11px 14px;
-      border: 1px solid var(--rule);
-      background: var(--bg);
-      font-family: var(--font-body);
-      font-size: 14px;
-      color: var(--ink);
-      outline: none;
-      transition: border-color 0.15s;
-    }
-
-    .signup-form input:focus { border-color: var(--accent); }
-    .signup-form input::placeholder { color: #AAAAAA; }
-
-    .signup-form select {
-      width: 100%;
-      padding: 11px 36px 11px 14px;
-      border: 1px solid var(--rule);
-      background: var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23888880'/%3E%3C/svg%3E") no-repeat right 14px center;
-      font-family: var(--font-body);
-      font-size: 14px;
-      color: var(--ink);
-      outline: none;
-      appearance: none;
-      -webkit-appearance: none;
-      border-radius: 0;
-      transition: border-color 0.15s;
-    }
-    .signup-form select:focus { border-color: var(--accent); }
-    .signup-form select:invalid { color: #AAAAAA; }
-    .signup-form option { color: #0A0A0A; }
-    .signup-form .field-error { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.04em; color: #FF6B6B; min-height: 14px; }
-    .btn-primary:disabled { opacity: 0.6; cursor: wait; }
-
-    .signup-success { display: none; }
-    .signup-success.on { display: block; }
-    .signup-success h3 {
-      font-family: var(--font-head);
-      font-weight: 700;
-      font-size: 22px;
-      line-height: 1.2;
-      letter-spacing: -0.02em;
-      margin-bottom: 8px;
-    }
-    .signup-success p { font-size: 13px; color: var(--muted); line-height: 1.55; margin-bottom: 16px; }
-    .signup-success a.btn-primary { text-decoration: none; }
-
-    .hero-by {
-      font-family: var(--font-mono);
-      font-size: 11px;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin: -4px 0 18px;
-    }
-    .hero-by a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--accent); }
-    .hero-by a:hover { color: var(--accent); }
-
-    .btn-primary {
-      width: 100%;
-      padding: 12px 20px;
-      background: var(--accent);
-      color: var(--white);
-      font-family: var(--font-mono);
-      font-size: 11px;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      border: none;
-      cursor: pointer;
-      transition: background 0.2s;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-    }
-
-    .btn-primary:hover { background: var(--accent-hover); }
-
-    .signup-disclaimer {
-      font-size: 10px;
-      color: #AAAAAA;
-      margin-top: 8px;
-      font-family: var(--font-mono);
-      letter-spacing: 0.04em;
-    }
-
-    /* ─── SECTION WRAPPER ─── */
-    .section {
-      border-bottom: 1px solid var(--rule);
-      padding: 56px 32px;
-    }
-
-    .section-header {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      margin-bottom: 40px;
-      gap: 24px;
-    }
-
-    .section-label {
-      font-family: var(--font-mono);
-      font-size: 9px;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 10px;
-    }
-
-    .section-label::before {
-      content: '§ ';
-      color: var(--accent);
-    }
-
-    .section h2 {
-      font-family: var(--font-head);
-      font-weight: 700;
-      font-size: clamp(28px, 3.5vw, 48px);
-      line-height: 1.1;
-      letter-spacing: -0.025em;
-    }
-
-    .section h2 em {
-      font-style: italic;
-      font-weight: 400;
-      color: var(--accent);
-    }
-
-    .section-cta {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 10px 18px;
-      border: 1px solid var(--ink);
-      font-family: var(--font-mono);
-      font-size: 10px;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--ink);
-      white-space: nowrap;
-      transition: background 0.15s, color 0.15s;
-      flex-shrink: 0;
-      align-self: flex-end;
-    }
-
-    .section-cta:hover { background: var(--ink); color: var(--white); text-decoration: none; }
-
-    /* ─── PENDING CARD ─── */
-    .pending-card {
-      border: 1px solid var(--rule);
-      padding: 56px 32px;
-      text-align: center;
-    }
-
-    .pending-tag {
-      display: inline-block;
-      font-family: var(--font-mono);
-      font-size: 10px;
-      letter-spacing: 0.1em;
-      color: var(--muted);
-      border: 1px solid var(--rule);
-      padding: 4px 10px;
-      margin-bottom: 16px;
-    }
-
-    .pending-card h3 {
-      font-family: var(--font-head);
-      font-weight: 700;
-      font-size: 28px;
-      letter-spacing: -0.02em;
-      margin-bottom: 10px;
-    }
-
-    .pending-card h3 em {
-      font-style: italic;
-      font-weight: 400;
-      color: var(--accent);
-    }
-
-    .pending-card p {
-      font-size: 13px;
-      color: var(--muted);
-      max-width: 400px;
-      margin: 0 auto;
-      line-height: 1.6;
-    }
-
-    /* ─── PODCAST CARD ─── */
-    .podcast-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1px;
-      background: var(--rule);
-      border: 1px solid var(--rule);
-    }
-
-    .podcast-content {
-      background: var(--bg);
-      padding: 32px;
-    }
-
-    .podcast-content .pending-tag { margin-bottom: 12px; }
-
-    .podcast-content h3 {
-      font-family: var(--font-head);
-      font-weight: 700;
-      font-size: 22px;
-      letter-spacing: -0.02em;
-      margin-bottom: 10px;
-      line-height: 1.2;
-    }
-
-    .podcast-content h3 em { font-style: italic; font-weight: 400; color: var(--accent); }
-
-    .podcast-content p {
-      font-size: 13px;
-      color: var(--muted);
-      line-height: 1.6;
-      margin-bottom: 20px;
-    }
-
-    .btn-outline {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 10px 18px;
-      border: 1px solid var(--ink);
-      font-family: var(--font-mono);
-      font-size: 10px;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--ink);
-      background: transparent;
-      cursor: pointer;
-      transition: background 0.15s, color 0.15s;
-    }
-
-    .btn-outline:hover { background: var(--ink); color: var(--white); text-decoration: none; }
-
-    .podcast-visual {
-      background: var(--ink);
-      min-height: 240px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .podcast-visual-text {
-      font-family: var(--font-mono);
-      font-size: 9px;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: #333;
-      position: absolute;
-      bottom: 16px;
-      right: 16px;
-    }
-
-    .podcast-globe {
-      width: 120px;
-      height: 120px;
-      border-radius: 50%;
-      border: 1px solid #222;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-    }
-
-    .podcast-globe::before {
-      content: '';
-      position: absolute;
-      width: 80px;
-      height: 80px;
-      border-radius: 50%;
-      border: 1px solid #1A56FF33;
-    }
-
-    .podcast-globe-inner {
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      background: #1A56FF22;
-      border: 1px solid #1A56FF55;
-    }
-
-    /* ─── TELEGRAM CARD ─── */
-    .telegram-section {
-      background: var(--ink);
-      color: var(--white);
-      border-bottom: 1px solid #1A1A1A;
-      padding: 56px 32px;
-      display: grid;
-      grid-template-columns: 1fr 380px;
-      gap: 64px;
-      align-items: center;
-    }
-
-    .telegram-section .section-label { color: #555; }
-    .telegram-section .section-label::before { color: #1A56FF; }
-
-    .telegram-section h2 {
-      font-family: var(--font-head);
-      font-weight: 700;
-      font-size: clamp(28px, 3.5vw, 44px);
-      line-height: 1.1;
-      letter-spacing: -0.025em;
-      color: var(--white);
-      margin-top: 8px;
-    }
-
-    .telegram-section h2 em {
-      font-style: italic;
-      font-weight: 400;
-      color: #1A56FF;
-    }
-
-    .telegram-section p {
-      font-size: 14px;
-      color: #888;
-      line-height: 1.65;
-      margin-top: 16px;
-      max-width: 480px;
-    }
-
-    .telegram-card {
-      background: #111;
-      border: 1px solid #222;
-      padding: 32px;
-    }
-
-    .telegram-card-label {
-      font-family: var(--font-mono);
-      font-size: 9px;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: #555;
-      margin-bottom: 12px;
-    }
-
-    .telegram-card h3 {
-      font-family: var(--font-head);
-      font-weight: 700;
-      font-size: 20px;
-      letter-spacing: -0.02em;
-      color: var(--white);
-      margin-bottom: 8px;
-    }
-
-    .telegram-card p {
-      font-size: 13px;
-      color: #666;
-      line-height: 1.55;
-      margin-bottom: 20px;
-    }
-
-    .btn-telegram {
-      width: 100%;
-      padding: 12px 20px;
-      background: #1A56FF;
-      color: var(--white);
-      font-family: var(--font-mono);
-      font-size: 11px;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      border: none;
-      cursor: pointer;
-      transition: background 0.2s;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      text-decoration: none;
-    }
-
-    .btn-telegram:hover { background: #0F3FCC; text-decoration: none; }
-
-    .telegram-access-note {
-      font-family: var(--font-mono);
-      font-size: 10px;
-      letter-spacing: 0.04em;
-      color: #444;
-      margin-top: 10px;
-      text-align: center;
-    }
-
-    /* ─── SECTORS GRID ─── */
-    .sectors-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1px;
-      background: var(--rule);
-      border: 1px solid var(--rule);
-      margin-top: 0;
-    }
-
-    .sector-card {
-      background: var(--bg);
-      padding: 28px 24px 24px;
-      position: relative;
-      overflow: hidden;
-      transition: background 0.15s;
-      min-height: 160px;
-    }
-
-    .sector-card:hover { background: var(--card-bg); }
-
-    .sector-watermark {
-      position: absolute;
-      top: -10px;
-      right: 8px;
-      font-family: var(--font-head);
-      font-weight: 700;
-      font-size: 88px;
-      color: var(--rule);
-      line-height: 1;
-      pointer-events: none;
-      transition: color 0.15s, transform 0.2s;
-      user-select: none;
-    }
-
-    .sector-card:hover .sector-watermark {
-      color: #C8C8C0;
-      transform: translateY(-4px);
-    }
-
-    .sector-num {
-      font-family: var(--font-mono);
-      font-size: 9px;
-      letter-spacing: 0.12em;
-      color: var(--muted);
-      margin-bottom: 10px;
-    }
-
-    .sector-card h3 {
-      font-family: var(--font-head);
-      font-weight: 700;
-      font-size: 18px;
-      letter-spacing: -0.01em;
-      margin-bottom: 6px;
-      position: relative;
-      z-index: 1;
-    }
-
-    .sector-card p {
-      font-size: 12px;
-      color: var(--muted);
-      line-height: 1.5;
-      position: relative;
-      z-index: 1;
-    }
-
-    /* ─── ABOUT STRIP ─── */
-    .about-strip {
-      padding: 56px 32px;
-      border-bottom: 1px solid var(--rule);
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 64px;
-      align-items: start;
-    }
-
-    .about-strip h2 {
-      font-family: var(--font-head);
-      font-weight: 700;
-      font-size: clamp(24px, 3vw, 36px);
-      letter-spacing: -0.025em;
-      line-height: 1.15;
-      margin-top: 10px;
-    }
-
-    .about-strip p {
-      font-size: 14px;
-      color: var(--muted);
-      line-height: 1.7;
-      margin-bottom: 16px;
-    }
-
-    .about-strip p strong { color: var(--ink); font-weight: 600; }
-
-    /* ─── FOOTER ─── */
-    footer {
-      background: var(--ink);
-      color: #555;
-      padding: 32px;
-      display: grid;
-      grid-template-columns: 1fr auto;
-      align-items: center;
-      gap: 32px;
-    }
-
-    .footer-logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-family: var(--font-head);
-      font-weight: 700;
-      font-size: 14px;
-      color: var(--white);
-      margin-bottom: 6px;
-    }
-
-    .footer-logo-icon {
-      width: 24px;
-      height: 24px;
-      background: var(--accent);
-      color: var(--white);
-      font-family: var(--font-head);
-      font-weight: 700;
-      font-size: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 3px;
-    }
-
-    .footer-tagline {
-      font-size: 12px;
-      color: #444;
-      line-height: 1.5;
-      max-width: 360px;
-    }
-
-    .footer-right {
-      text-align: right;
-    }
-
-    .footer-links {
-      display: flex;
-      gap: 20px;
-      list-style: none;
-      font-family: var(--font-mono);
-      font-size: 9px;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      margin-bottom: 8px;
-      justify-content: flex-end;
-    }
-
-    .footer-links a { color: #444; transition: color 0.15s; }
-    .footer-links a:hover { color: var(--white); text-decoration: none; }
-
-    .footer-copy {
-      font-family: var(--font-mono);
-      font-size: 9px;
-      letter-spacing: 0.06em;
-      color: #333;
-    }
-
-    .footer-powered {
-      grid-column: 1 / -1;
-      border-top: 1px solid #1A1A1A;
-      padding-top: 20px;
-      margin-top: 8px;
-      font-family: var(--font-mono);
-      font-size: 9px;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: #333;
-      text-align: center;
-    }
-
-    .footer-powered a { color: #444; transition: color 0.15s; }
-    .footer-powered a:hover { color: var(--white); text-decoration: none; }
-
-    /* ─── RESPONSIVE ─── */
-    @media (max-width: 768px) {
-      .ticker-bar { padding: 6px 16px; }
-      nav { padding: 0 16px; }
-      .nav-links { gap: 16px; }
-      .hero { grid-template-columns: 1fr; gap: 40px; padding: 40px 16px; }
-      .signup-card { padding: 24px; }
-      .section { padding: 40px 16px; }
-      .section-header { flex-direction: column; }
-      .podcast-grid { grid-template-columns: 1fr; }
-      .telegram-section { grid-template-columns: 1fr; gap: 40px; padding: 40px 16px; }
-      .sectors-grid { grid-template-columns: 1fr 1fr; }
-      .about-strip { grid-template-columns: 1fr; gap: 32px; padding: 40px 16px; }
-      footer { grid-template-columns: 1fr; padding: 24px 16px; }
-      .footer-right { text-align: left; }
-      .footer-links { justify-content: flex-start; }
-    }
-
-    @media (max-width: 480px) {
-      .sectors-grid { grid-template-columns: 1fr; }
-      .nav-links { display: none; }
-    }
+      --bank: #E4EAE7; --paper: #F6F9F7; --ink: #0E2A3B; --slate: #47606D; --line: #B4C3C0;
+      --gold: #DDB65C; --deep: #1F5B69; --alert: #9C2F1F;
+      --display: "Texturina", Georgia, serif; --text: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+      --gutter: clamp(20px, 5vw, 72px);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body { margin: 0; background: var(--bank); color: var(--ink); font: 400 1.0625rem/1.6 var(--text); overflow-x: hidden; }
+    h1, h2, h3, p, ol, ul, dl, dd { margin: 0; padding: 0; }
+    h1, h2, h3 { font-family: var(--display); font-weight: 560; line-height: 1.06; letter-spacing: -.012em; text-wrap: balance; }
+    a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+    :focus-visible { outline: 3px solid var(--deep); outline-offset: 3px; }
+    .skip { position: absolute; left: -999px; } .skip:focus { left: 12px; top: 12px; background: var(--paper); padding: 10px 14px; z-index: 9; }
+
+    .top { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 22px var(--gutter); }
+    .mark { display: inline-flex; align-items: center; gap: 12px; font: 600 1.05rem/1 var(--display); text-decoration: none; }
+    .mark svg { width: 30px; height: 30px; display: block; }
+    .top nav { display: flex; align-items: center; gap: 28px; font-size: .97rem; }
+    .top nav a { text-decoration: none; padding: 10px 0; } .top nav a:hover { text-decoration: underline; }
+
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; border: 0; border-radius: 3px;
+      background: var(--ink); color: var(--paper); font: 600 1.03rem/1.2 var(--text); text-decoration: none; cursor: pointer; }
+    .button:hover { background: var(--deep); } .button:disabled { opacity: .65; cursor: progress; }
+
+    .hero { padding: clamp(32px, 5vh, 72px) 0 0; overflow: hidden; overflow: clip; }
+    .hero-copy { padding: 0 var(--gutter); display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(300px, .75fr); gap: 32px clamp(32px, 6vw, 104px); align-items: end; }
+    h1 { font-size: clamp(3.3rem, 9.4vw, 9rem); line-height: .9; letter-spacing: -.028em; }
+    .by { margin-top: clamp(26px, 3.2vw, 46px); color: var(--slate); }
+    .lead { font-size: clamp(1.15rem, 1.5vw, 1.35rem); line-height: 1.5; max-width: 34ch; }
+    .only { margin: 14px 0 26px; font: 560 clamp(1.15rem, 1.5vw, 1.35rem)/1.4 var(--display); }
+    .river { display: block; width: 100%; height: auto; margin-top: clamp(20px, 2.6vw, 44px); }
+    .river path { fill: none; stroke-width: 31; }
+    .river .cut { stroke: var(--bank); stroke-width: 43; }
+    .river .now { stroke: var(--ink); stroke-width: 29; }
+    .key { padding: 12px var(--gutter) 0; color: var(--slate); max-width: calc(62ch + var(--gutter) * 2); font-size: .97rem; }
+    @media (prefers-reduced-motion: no-preference) {
+      .hero .river g > * { animation: course .5s ease-out both; animation-delay: calc(var(--i) * 150ms); }
+      @keyframes course { from { opacity: 0; } }
+    }
+
+    .banks { padding: clamp(88px, 13vw, 176px) var(--gutter) clamp(72px, 10vw, 136px); }
+    .banks > h2, .way h2 { font-size: clamp(2.3rem, 5vw, 4.4rem); }
+    .banks-grid { display: grid; grid-template-columns: 1fr clamp(120px, 15vw, 210px) 1fr; margin-top: clamp(40px, 5vw, 72px); }
+    .bank { padding: clamp(16px, 3vw, 44px) 0; } .bank:last-child { align-self: end; padding-left: clamp(24px, 3vw, 48px); }
+    .bank h3 { font-size: clamp(1.7rem, 2.7vw, 2.5rem); }
+    .bank p { margin-top: 24px; max-width: 40ch; } .bank p + p { color: var(--slate); }
+    .bank a { display: inline-block; margin-top: 20px; font-weight: 600; padding: 6px 0; }
+    .channel { width: 100%; height: 100%; min-height: 520px; display: block; }
+    .channel path { fill: none; } 
+
+    .word { background: var(--paper); padding: clamp(72px, 10vw, 144px) var(--gutter); }
+    .word h2 { font-size: clamp(3rem, 10.5vw, 10rem); line-height: .95; letter-spacing: -.03em; }
+    .word-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 32px clamp(32px, 7vw, 120px); margin-top: clamp(32px, 4vw, 60px); }
+    .meaning { font-size: clamp(1.15rem, 1.6vw, 1.4rem); line-height: 1.5; max-width: 36ch; }
+    .tests { list-style: none; border-top: 1px solid var(--line); }
+    .tests li { padding: 18px 0; border-bottom: 1px solid var(--line); font-size: 1.12rem; }
+
+    .rule { background: var(--ink); color: var(--paper); padding: clamp(88px, 14vw, 200px) var(--gutter); }
+    .rule h2 { font-size: clamp(1.5rem, 2.4vw, 2.2rem); color: var(--gold); }
+    .rule .creed { font: 560 clamp(2.4rem, 7vw, 6.6rem)/1.02 var(--display); letter-spacing: -.022em; margin-top: 24px; max-width: 15ch; text-wrap: balance; }
+    .rule .limit { margin-top: 36px; max-width: 50ch; color: #C9D6D8; font-size: 1.12rem; }
+
+    .way { padding: clamp(72px, 10vw, 144px) var(--gutter); display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 48px clamp(32px, 7vw, 120px); align-items: start; }
+    .way-intro { position: sticky; top: 32px; } .way-intro > p { margin-top: 34px; max-width: 42ch; }
+    .steps { margin-top: 32px; padding-left: 1.4em; max-width: 42ch; } .steps li { padding: 6px 0 6px 6px; } .steps li::marker { font: 600 1.05em var(--display); }
+    .sheet { background: var(--paper); padding: clamp(24px, 4vw, 56px); border-radius: 3px; }
+    fieldset { border: 0; margin: 0; padding: 0; min-width: 0; } legend, label.f { display: block; font-weight: 600; margin-bottom: 8px; padding: 0; }
+    .side { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .side input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+    .side label { display: block; border: 1.5px solid var(--line); border-radius: 3px; padding: 15px 16px; cursor: pointer; font-weight: 600; line-height: 1.3; }
+    .side label span { display: block; font-weight: 400; color: var(--slate); font-size: .95rem; margin-top: 3px; }
+    .side label:hover { border-color: var(--slate); }
+    .side input:checked + label { border-color: var(--ink); background: var(--ink); color: var(--paper); } .side input:checked + label span { color: #C9D6D8; }
+    .side input:focus-visible + label { outline: 3px solid var(--deep); outline-offset: 3px; }
+    .row { margin-top: 22px; } .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+    .field { width: 100%; min-height: 52px; border: 1.5px solid #7F959D; border-radius: 3px; background: #fff; color: var(--ink); font: 400 1.03rem/1.3 var(--text); padding: 0 14px; }
+    select.field { appearance: none; -webkit-appearance: none; padding-right: 40px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%230E2A3B' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center; }
+    .field:focus { outline: 3px solid var(--deep); outline-offset: 1px; } .field[aria-invalid="true"] { border-color: var(--alert); }
+    .error { color: var(--alert); font-weight: 600; min-height: 1.6em; margin: 14px 0 6px; }
+    .sheet .button { width: 100%; } .small { color: var(--slate); font-size: .95rem; margin-top: 14px; }
+    .trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+    .done h3 { font-size: clamp(1.9rem, 3vw, 2.7rem); } .done p { margin: 24px 0 26px; max-width: 44ch; } .done .small { margin: 14px 0 0; }
+    [hidden] { display: none !important; }
+
+    footer { border-top: 1px solid var(--line); padding: 44px var(--gutter) 56px; display: grid; grid-template-columns: 1fr minmax(0, 60ch); gap: 24px clamp(32px, 7vw, 120px); font-size: .97rem; }
+    footer .small { margin: 0; } footer p + p { margin-top: 8px; }
+
+    @media (max-width: 860px) {
+      .top nav a:not(.keep) { display: none; }
+      .hero-copy, .word-grid, .way, footer { grid-template-columns: minmax(0, 1fr); }
+      .river { width: 175%; margin-left: -62%; margin-top: 28px; }
+      .banks-grid { grid-template-columns: 1fr; } .channel { min-height: 0; height: 300px; width: 121px; margin-left: 38%; }
+      .bank:last-child { justify-self: end; width: 86%; padding-left: 0; } .bank:first-child { width: 86%; }
+      .way-intro { position: static; }
+    }
+    @media (max-width: 480px) { .two { grid-template-columns: 1fr; } .two .row + .row { margin-top: 22px; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   </style>
 </head>
 <body>
+  <a class="skip" href="#apply">Skip to the application</a>
 
-  <!-- TICKER BAR -->
-  <div class="ticker-bar">
-    <span>26.2041° S, 28.0473° E</span>
-    <span class="ticker-live">● THE FRONTIER SYNDICATE · LIVE</span>
-    <span>74.0060° W</span>
-  </div>
+  <header class="top">
+    <a class="mark" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="3" fill="#0E2A3B"/><path d="M-4 40C14 40 12 14 27 14S38 50 52 50 60 30 70 30" fill="none" stroke="#DDB65C" stroke-width="7"/><path d="M-4 40C16 40 13 22 27 22S38 42 51 42 60 30 70 30" fill="none" stroke="#F6F9F7" stroke-width="7"/></svg><span>Riviere</span></a>
+    <nav aria-label="Main">
+      <a href="#banks">Who it's for</a>
+      <a href="#rule-zero">Rule Zero</a>
+      <a class="keep" href="#apply">Apply for a seat</a>
+    </nav>
+  </header>
 
-  <!-- NAV -->
-  <nav>
-    <div class="nav-logo">
-      <img class="nav-logo-icon" src="/favicon.svg" alt="" width="28" height="28" style="padding:0;background:none;" />
-      <span>The Frontier Syndicate</span>
-    </div>
-    <ul class="nav-links">
-      <li><a href="#apply">Apply</a></li>
-      <li><a href="#intelligence">Intelligence</a></li>
-      <li><a href="#network">Network</a></li>
-      <li><a href="#sectors">Sectors</a></li>
-    </ul>
-  </nav>
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-left">
-      <div class="hero-eyebrow">F/01 · By invitation. At the frontier.</div>
-      <h1>The Frontier //<br /><em>Syndicate.</em></h1>
-      <p class="hero-by">by <a href="https://www.jeanjacquesjansevanrensburg.com/">Jean Jacques Janse van Rensburg</a></p>
-      <p class="hero-sub">
-        A private intelligence syndicate for frontier builders, allocators, and deal-makers.
-        Weekly signals on AI systems, private equity, deep tech, and the infrastructure
-        defining the next cycle. Written for the few who will build it.
-      </p>
-      <p class="hero-meta">Powered by Selfbuiltsystems &amp; LNCELOT Intelligence</p>
-    </div>
-    <div class="hero-right">
-      <div class="signup-card" id="apply">
-        <div class="signup-apply">
-          <div class="signup-card-label">[Step 01] Apply</div>
-          <h2>Request your <em>seat.</em></h2>
-          <p class="signup-card-desc">
-            A curated room for frontier builders. Tell us what you are building.
-            Approved members receive the private group invite.
-          </p>
-          <form class="signup-form" onsubmit="handleSignup(event)" oninput="this.querySelector('.field-error').textContent=''" novalidate>
-            <input type="text" name="name" placeholder="Full name" required autocomplete="name" maxlength="120" />
-            <input type="email" name="email" placeholder="Email" required autocomplete="email" maxlength="320" />
-            <select name="building_type" required aria-label="What are you building?">
-              <option value="" disabled selected>What are you building?</option>
-              <option>Agency or service business</option>
-              <option>E-commerce or product brand</option>
-              <option>Software, SaaS or AI product</option>
-              <option>Content or personal brand</option>
-              <option>Trading or investing</option>
-              <option>Infrastructure, energy or hardware</option>
-              <option>Not building yet, exploring</option>
-            </select>
-            <select name="stage" required aria-label="Where are you at?">
-              <option value="" disabled selected>Where are you at?</option>
-              <option>Idea or pre-revenue</option>
-              <option>Under $10k a month</option>
-              <option>$10k to $100k a month</option>
-              <option>$100k+ a month</option>
-            </select>
-            <input type="text" name="company" placeholder="Company or project, in one line" required maxlength="200" />
-            <input type="text" name="instagram" placeholder="Instagram handle (optional)" maxlength="60" autocomplete="off" />
-            <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" />
-            <div class="field-error" role="alert"></div>
-            <button type="submit" class="btn-primary">
-              Request access →
-            </button>
-          </form>
-          <p class="signup-disclaimer">Every request is reviewed. No spam, ever.</p>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div>
+          <h1>The Riviere Syndicate</h1>
+          <p class="by">by <a href="https://www.jeanjacquesjansevanrensburg.com/">Jean Jacques Janse van Rensburg</a></p>
         </div>
-        <div class="signup-success" role="status">
-          <div class="signup-card-label">[Step 02] Request received</div>
-          <h3>Your seat is reserved.</h3>
-          <p>
-            Open the private group and request entry. Seats are confirmed by hand,
-            so use the same name you applied with.
-          </p>
-          <a class="btn-primary signup-invite" href="#" target="_blank" rel="noopener noreferrer">Open the private group →</a>
-          <p class="signup-disclaimer" style="margin-top:12px;">This invite is tied to your application. Do not share it.</p>
+        <div>
+          <p class="lead">A river doesn't ask permission. It cuts its own path and connects everything it touches. This one runs between frontier builders and the people who fund them.</p>
+          <p class="only">Worldwrights only.</p>
+          <a class="button" href="#apply">Apply for a seat</a>
         </div>
       </div>
-    </div>
-  </section>
+      <svg class="river" viewBox="0 -262 2400 516" role="img" aria-label="Map of a river showing nine abandoned courses in colour and its present course in dark ink"><g><path style="--i:0" stroke="#CBD5CE" d="M-58,31Q-26,30 -10,30Q6,29 22,28Q38,27 54,26Q70,24 86,22Q101,20 117,18Q133,16 149,13Q165,10 180,7Q196,4 212,1Q227,-2 243,-6Q259,-9 274,-12Q290,-15 306,-18Q321,-21 337,-24Q353,-26 369,-28Q385,-30 401,-31Q417,-32 433,-32Q449,-32 465,-31Q481,-30 497,-29Q513,-27 528,-24Q544,-22 560,-19Q576,-16 591,-12Q607,-9 622,-5Q638,-1 654,2Q669,6 685,9Q700,12 716,15Q732,18 748,20Q764,21 780,22Q796,23 812,23Q828,23 844,23Q860,22 876,20Q892,19 907,17Q923,15 939,12Q955,10 971,8Q987,6 1002,3Q1018,1 1034,-1Q1050,-3 1066,-4Q1082,-5 1098,-6Q1114,-7 1130,-8Q1146,-9 1162,-9Q1178,-9 1194,-9Q1210,-9 1226,-9Q1242,-9 1258,-9Q1274,-8 1290,-8Q1306,-8 1322,-8Q1338,-8 1354,-7Q1370,-7 1386,-7Q1402,-6 1418,-6Q1434,-5 1450,-5Q1466,-4 1482,-3Q1498,-2 1514,-1Q1530,0 1546,1Q1562,3 1578,4Q1594,5 1609,6Q1625,7 1641,8Q1657,9 1673,9Q1689,10 1705,9Q1721,9 1737,9Q1753,8 1769,7Q1785,6 1801,4Q1817,3 1833,1Q1849,0 1865,-2Q1881,-4 1897,-5Q1913,-6 1929,-7Q1945,-8 1961,-8Q1977,-9 1993,-8Q2009,-8 2025,-7Q2041,-6 2057,-5Q2072,-4 2088,-2Q2104,0 2120,1Q2136,3 2152,5Q2168,6 2184,8Q2200,9 2216,10Q2232,11 2248,11Q2264,12 2280,12Q2296,12 2312,11Q2328,11 2344,10Q2360,9 2376,8Q2392,7 2408,6Q2424,5 2440,4"/><path style="--i:1" stroke="#E2D49C" d="M-58,35Q-26,35 -10,35Q6,35 22,35Q38,34 54,33Q70,33 85,31Q101,30 117,28Q133,26 149,24Q165,21 181,18Q196,16 212,12Q228,9 243,5Q259,2 274,-2Q290,-6 305,-10Q321,-14 336,-18Q352,-22 367,-26Q383,-30 399,-33Q414,-36 430,-39Q446,-41 462,-43Q478,-44 494,-44Q510,-45 526,-44Q542,-43 558,-41Q573,-39 589,-36Q605,-33 620,-29Q636,-25 651,-20Q666,-16 681,-10Q697,-5 712,0Q727,6 742,11Q757,16 772,21Q788,25 803,29Q819,33 834,35Q850,38 866,39Q882,40 898,40Q914,39 930,38Q946,36 962,33Q977,30 993,26Q1009,23 1024,19Q1040,14 1055,10Q1070,6 1086,2Q1101,-2 1117,-6Q1132,-10 1148,-13Q1164,-16 1180,-18Q1196,-20 1212,-21Q1228,-22 1244,-22Q1260,-22 1276,-21Q1292,-20 1307,-19Q1323,-18 1339,-16Q1355,-15 1371,-13Q1387,-12 1403,-10Q1419,-9 1435,-7Q1451,-6 1467,-5Q1483,-4 1499,-3Q1515,-2 1531,-1Q1547,0 1563,1Q1579,1 1595,2Q1611,3 1627,4Q1643,5 1658,6Q1674,7 1690,8Q1706,10 1722,10Q1738,11 1754,12Q1770,13 1786,13Q1802,13 1818,13Q1834,12 1850,11Q1866,10 1882,8Q1898,7 1914,5Q1930,2 1946,0Q1961,-2 1977,-5Q1993,-7 2009,-9Q2025,-11 2041,-12Q2057,-13 2073,-14Q2089,-14 2105,-14Q2121,-13 2137,-12Q2153,-11 2168,-8Q2184,-6 2200,-4Q2216,-1 2232,2Q2247,5 2263,8Q2279,10 2295,13Q2310,15 2326,17Q2342,18 2358,19Q2374,20 2390,19Q2406,19 2422,18"/><path style="--i:2" stroke="#DDB65C" d="M-59,37Q-27,39 -11,39Q5,40 21,40Q37,40 53,40Q69,39 85,39Q101,38 117,37Q133,35 149,34Q165,32 181,30Q197,27 212,24Q228,22 244,18Q259,15 275,11Q290,7 306,3Q321,-2 337,-6Q352,-11 367,-16Q382,-21 398,-26Q413,-30 428,-35Q444,-40 459,-44Q474,-48 490,-51Q506,-54 522,-56Q538,-58 554,-59Q570,-60 586,-59Q601,-58 617,-56Q633,-54 649,-50Q664,-46 680,-41Q695,-37 710,-31Q724,-25 739,-18Q754,-11 768,-4Q782,3 796,10Q811,18 825,25Q839,32 854,38Q869,44 884,49Q899,54 915,57Q931,60 947,61Q963,62 979,61Q995,60 1010,57Q1026,54 1041,50Q1057,45 1072,40Q1087,34 1101,28Q1116,21 1130,14Q1145,7 1159,1Q1174,-6 1189,-12Q1203,-19 1218,-24Q1233,-29 1249,-33Q1264,-37 1280,-39Q1296,-42 1312,-42Q1328,-43 1344,-41Q1360,-40 1376,-38Q1392,-36 1407,-32Q1423,-29 1439,-25Q1454,-21 1470,-17Q1485,-14 1501,-10Q1516,-6 1532,-3Q1548,1 1563,3Q1579,6 1595,8Q1611,9 1627,11Q1643,12 1659,13Q1675,13 1691,13Q1707,14 1723,14Q1739,14 1755,14Q1771,14 1787,14Q1803,14 1819,14Q1835,14 1851,14Q1867,14 1883,14Q1899,14 1915,13Q1931,13 1947,11Q1963,10 1978,8Q1994,7 2010,4Q2026,2 2042,-1Q2058,-4 2073,-7Q2089,-10 2105,-12Q2121,-15 2136,-17Q2152,-19 2168,-20Q2184,-21 2200,-21Q2216,-21 2232,-19Q2248,-18 2264,-15Q2280,-12 2295,-9Q2311,-5 2326,-1Q2342,3 2357,8Q2372,12 2388,16Q2403,20 2419,23"/><path style="--i:3" stroke="#C0935F" d="M-59,39Q-27,41 -11,42Q5,43 21,44Q37,44 53,44Q69,45 85,44Q101,44 117,44Q133,43 149,42Q165,41 181,39Q197,38 213,35Q229,33 244,30Q260,28 276,24Q291,21 307,17Q322,13 338,8Q353,4 368,-1Q383,-6 398,-12Q413,-17 428,-23Q443,-29 458,-35Q473,-40 488,-46Q503,-51 518,-56Q534,-61 549,-65Q565,-69 580,-72Q596,-74 612,-75Q628,-76 644,-76Q660,-75 676,-73Q692,-70 707,-66Q723,-62 737,-56Q752,-50 767,-43Q781,-36 795,-28Q809,-20 822,-11Q836,-2 849,7Q862,16 875,26Q887,35 901,44Q914,53 928,61Q942,68 957,74Q972,80 987,84Q1003,87 1019,88Q1035,89 1051,88Q1067,86 1082,82Q1097,78 1112,72Q1127,66 1141,58Q1155,50 1169,42Q1182,33 1195,24Q1208,14 1221,5Q1233,-5 1246,-14Q1259,-24 1273,-33Q1286,-41 1300,-48Q1315,-56 1330,-61Q1345,-66 1361,-68Q1377,-71 1393,-71Q1409,-71 1424,-68Q1440,-66 1456,-62Q1471,-58 1486,-52Q1501,-46 1516,-40Q1530,-33 1545,-26Q1559,-20 1574,-13Q1588,-6 1603,1Q1617,7 1632,12Q1647,18 1663,22Q1678,26 1694,29Q1710,31 1726,33Q1742,34 1758,34Q1774,33 1790,32Q1806,31 1822,29Q1838,28 1853,25Q1869,23 1885,21Q1901,19 1917,17Q1933,15 1949,14Q1965,12 1981,11Q1996,9 2012,8Q2028,6 2044,5Q2060,3 2076,1Q2092,0 2108,-3Q2124,-5 2139,-7Q2155,-10 2171,-13Q2187,-15 2203,-18Q2218,-21 2234,-23Q2250,-25 2266,-26Q2282,-27 2298,-27Q2314,-27 2330,-25Q2346,-23 2361,-20Q2377,-17 2393,-12Q2408,-8 2423,-2"/><path style="--i:4" stroke="#A9BDB4" d="M-59,41Q-27,43 -11,44Q5,45 21,46Q37,47 53,48Q69,48 85,49Q101,49 117,49Q133,49 149,48Q165,48 181,47Q197,46 213,45Q229,43 245,41Q260,39 276,36Q292,34 308,30Q323,27 339,23Q354,19 370,14Q385,10 400,4Q415,-1 430,-7Q445,-13 459,-19Q474,-26 489,-32Q503,-39 518,-46Q532,-52 547,-59Q562,-65 576,-71Q591,-77 607,-81Q622,-86 638,-89Q653,-92 669,-94Q685,-95 701,-94Q717,-94 733,-91Q749,-88 764,-83Q779,-79 794,-72Q808,-66 822,-58Q836,-50 849,-41Q862,-31 875,-21Q887,-11 899,0Q910,11 922,22Q933,34 944,45Q955,56 967,67Q979,78 992,87Q1005,97 1019,104Q1033,111 1049,115Q1064,119 1080,120Q1096,121 1112,119Q1128,117 1143,112Q1158,107 1172,100Q1187,92 1200,83Q1213,74 1225,64Q1237,54 1249,42Q1260,31 1271,19Q1282,7 1292,-5Q1302,-17 1313,-29Q1323,-41 1335,-52Q1346,-63 1359,-73Q1372,-83 1386,-90Q1401,-97 1416,-101Q1432,-105 1448,-105Q1464,-106 1479,-104Q1495,-101 1510,-96Q1526,-92 1540,-85Q1554,-78 1568,-69Q1582,-61 1595,-51Q1607,-42 1620,-32Q1633,-22 1645,-12Q1658,-2 1671,7Q1683,17 1697,25Q1710,34 1725,41Q1739,48 1754,53Q1770,58 1785,60Q1801,63 1817,63Q1833,63 1849,61Q1865,59 1881,56Q1896,53 1912,48Q1927,44 1942,39Q1957,34 1972,28Q1988,23 2003,18Q2018,13 2033,9Q2049,5 2064,1Q2080,-3 2096,-6Q2111,-8 2127,-11Q2143,-13 2159,-15Q2175,-16 2191,-18Q2207,-19 2223,-20Q2239,-22 2255,-23Q2271,-24 2287,-26Q2302,-27 2318,-28Q2334,-29 2350,-29Q2366,-30 2382,-29Q2398,-29 2414,-27"/><path style="--i:5" stroke="#86ADAB" d="M-59,41Q-27,44 -11,45Q5,47 21,48Q37,49 53,50Q69,51 85,51Q101,52 117,52Q133,53 149,53Q165,53 181,53Q197,52 213,51Q229,51 245,49Q261,48 276,46Q292,44 308,41Q324,39 339,35Q355,32 371,28Q386,24 401,20Q417,15 432,9Q447,4 462,-2Q476,-8 491,-15Q506,-22 520,-29Q534,-36 548,-44Q562,-51 576,-59Q590,-66 605,-74Q619,-81 634,-87Q648,-94 663,-99Q679,-104 694,-107Q710,-111 726,-112Q742,-114 758,-113Q774,-112 789,-109Q805,-105 820,-100Q835,-95 849,-87Q864,-80 877,-71Q890,-63 903,-52Q915,-42 926,-31Q938,-20 948,-8Q959,5 968,17Q978,30 987,43Q996,56 1005,69Q1015,82 1025,94Q1036,106 1048,117Q1060,127 1074,135Q1088,143 1103,147Q1119,152 1135,152Q1151,153 1166,150Q1182,148 1197,142Q1212,136 1226,128Q1240,120 1252,110Q1265,100 1276,89Q1287,77 1297,65Q1307,52 1316,39Q1325,26 1334,12Q1342,-1 1350,-15Q1358,-29 1366,-43Q1374,-57 1383,-70Q1392,-83 1403,-95Q1414,-106 1427,-116Q1440,-125 1455,-131Q1470,-137 1486,-139Q1501,-142 1517,-140Q1533,-139 1549,-135Q1564,-130 1578,-124Q1593,-117 1606,-108Q1619,-99 1632,-89Q1644,-78 1655,-67Q1666,-56 1677,-44Q1688,-32 1698,-20Q1708,-7 1719,5Q1729,17 1740,29Q1751,40 1763,51Q1776,61 1789,69Q1803,78 1818,84Q1832,90 1848,92Q1864,95 1880,95Q1896,95 1912,93Q1927,90 1943,85Q1958,80 1973,74Q1987,68 2001,60Q2016,53 2030,45Q2043,37 2057,29Q2071,21 2085,13Q2099,5 2113,-2Q2128,-9 2142,-15Q2157,-21 2173,-26Q2188,-30 2203,-34Q2219,-37 2235,-39Q2251,-40 2267,-41Q2283,-42 2299,-41Q2315,-41 2331,-40Q2347,-39 2363,-38Q2379,-37 2395,-35Q2411,-34 2427,-32"/><path style="--i:6" stroke="#5E9699" d="M-59,42Q-27,45 -11,46Q5,47 21,49Q37,50 53,51Q69,52 85,53Q101,54 117,55Q133,55 149,56Q165,56 181,56Q197,56 213,56Q229,56 244,55Q260,54 276,53Q292,52 308,50Q324,48 340,45Q356,43 371,39Q387,36 403,32Q418,28 433,24Q449,19 464,14Q479,8 494,2Q508,-4 523,-11Q537,-18 551,-26Q565,-33 579,-41Q593,-49 607,-58Q620,-66 634,-74Q648,-82 662,-90Q676,-98 690,-104Q705,-111 720,-116Q735,-121 751,-125Q767,-128 783,-129Q798,-129 814,-128Q830,-126 846,-123Q861,-119 876,-113Q891,-106 905,-98Q919,-91 931,-81Q944,-71 956,-60Q967,-49 978,-37Q988,-25 998,-12Q1007,1 1015,15Q1023,29 1031,43Q1038,57 1045,71Q1053,85 1061,99Q1069,113 1079,125Q1089,138 1101,148Q1113,159 1127,166Q1141,173 1157,177Q1172,181 1188,180Q1204,180 1220,176Q1235,172 1250,166Q1264,159 1278,150Q1291,141 1303,130Q1315,120 1325,107Q1335,95 1344,82Q1354,69 1361,55Q1369,41 1376,27Q1383,12 1389,-2Q1395,-17 1401,-32Q1407,-47 1413,-62Q1419,-77 1426,-91Q1434,-105 1444,-118Q1453,-131 1465,-141Q1477,-151 1492,-159Q1506,-166 1522,-169Q1537,-172 1553,-172Q1569,-171 1585,-167Q1600,-163 1615,-157Q1629,-150 1643,-141Q1656,-132 1668,-122Q1680,-111 1691,-100Q1702,-88 1711,-75Q1721,-63 1730,-49Q1739,-36 1748,-23Q1756,-9 1765,5Q1773,18 1782,32Q1790,45 1800,58Q1810,70 1822,81Q1833,92 1846,101Q1860,110 1875,116Q1890,122 1905,124Q1921,127 1937,126Q1953,125 1969,121Q1984,118 1999,112Q2014,106 2028,98Q2042,91 2055,82Q2069,73 2081,63Q2094,53 2106,43Q2118,33 2131,22Q2143,12 2155,2Q2168,-8 2181,-17Q2194,-26 2208,-34Q2222,-42 2237,-48Q2251,-55 2267,-59Q2282,-63 2298,-65Q2314,-67 2330,-67Q2346,-68 2362,-66Q2378,-65 2393,-62Q2409,-59 2425,-56"/><path style="--i:7" stroke="#3A7C88" d="M-59,42Q-27,45 -11,46Q5,48 21,49Q37,50 53,52Q69,53 84,54Q100,55 116,56Q132,57 148,58Q164,58 180,59Q196,59 212,59Q228,59 244,59Q260,58 276,57Q292,57 308,55Q324,54 340,52Q356,50 372,48Q388,45 403,42Q419,38 434,35Q450,31 465,26Q480,21 496,16Q511,10 525,4Q540,-2 554,-9Q569,-16 583,-24Q597,-32 610,-40Q624,-49 637,-57Q651,-66 664,-75Q678,-83 691,-92Q705,-100 719,-108Q733,-115 748,-121Q763,-128 778,-132Q793,-137 809,-139Q825,-141 841,-141Q857,-140 873,-138Q889,-135 904,-130Q919,-125 933,-118Q948,-111 961,-102Q974,-93 986,-83Q998,-72 1009,-60Q1020,-49 1030,-36Q1039,-23 1047,-9Q1055,4 1062,19Q1069,33 1075,48Q1081,63 1087,78Q1093,93 1100,107Q1106,122 1115,135Q1123,149 1134,161Q1145,172 1158,181Q1172,190 1187,195Q1202,200 1218,201Q1234,202 1250,199Q1265,197 1280,191Q1295,185 1309,176Q1322,168 1335,158Q1347,147 1358,136Q1368,124 1378,111Q1387,98 1395,84Q1403,70 1410,56Q1416,41 1422,26Q1427,11 1432,-4Q1437,-20 1441,-35Q1445,-51 1449,-66Q1454,-81 1459,-96Q1465,-111 1472,-125Q1480,-140 1490,-152Q1500,-164 1513,-173Q1526,-183 1541,-188Q1556,-194 1572,-195Q1588,-197 1604,-195Q1620,-193 1635,-188Q1650,-182 1664,-175Q1678,-167 1691,-157Q1703,-148 1715,-136Q1726,-125 1736,-113Q1746,-100 1755,-87Q1764,-74 1772,-60Q1780,-46 1788,-32Q1795,-18 1802,-4Q1809,11 1816,25Q1823,40 1830,54Q1838,68 1847,81Q1856,94 1867,106Q1878,118 1891,127Q1904,136 1919,142Q1934,148 1949,150Q1965,153 1981,152Q1997,151 2013,147Q2028,143 2043,137Q2058,131 2071,123Q2085,114 2098,105Q2111,95 2123,84Q2134,74 2146,62Q2157,51 2168,39Q2179,28 2189,16Q2200,4 2211,-8Q2222,-19 2234,-30Q2246,-41 2259,-51Q2271,-60 2285,-68Q2300,-75 2315,-81Q2330,-86 2345,-89Q2361,-92 2377,-93Q2393,-93 2409,-91Q2425,-90 2440,-86"/><path style="--i:8" stroke="#1F5B69" d="M-59,42Q-27,45 -11,46Q5,48 21,49Q37,51 53,52Q68,53 84,55Q100,56 116,57Q132,58 148,59Q164,59 180,60Q196,60 212,61Q228,61 244,61Q260,61 276,60Q292,60 308,59Q324,58 340,57Q356,55 372,53Q388,51 404,48Q419,46 435,42Q451,39 466,35Q482,31 497,26Q512,21 527,16Q542,10 557,4Q572,-2 586,-9Q600,-17 614,-25Q628,-32 642,-41Q655,-49 668,-58Q682,-67 695,-76Q708,-85 722,-93Q735,-102 749,-110Q763,-118 778,-125Q792,-131 807,-136Q823,-141 838,-144Q854,-147 870,-148Q886,-148 902,-147Q918,-145 933,-141Q949,-136 963,-130Q978,-124 992,-115Q1005,-107 1018,-97Q1030,-87 1041,-76Q1053,-64 1063,-52Q1072,-39 1081,-25Q1089,-12 1096,3Q1103,17 1109,32Q1115,47 1120,62Q1125,77 1130,92Q1135,108 1141,122Q1147,137 1156,151Q1164,164 1175,176Q1186,187 1200,196Q1213,204 1228,209Q1244,214 1260,214Q1276,215 1291,212Q1307,209 1322,203Q1337,197 1350,188Q1364,180 1376,169Q1388,159 1398,146Q1408,134 1417,121Q1426,108 1434,94Q1441,80 1448,65Q1454,50 1459,35Q1464,20 1468,4Q1472,-11 1475,-27Q1478,-43 1481,-58Q1484,-74 1488,-90Q1492,-105 1497,-120Q1502,-135 1510,-149Q1518,-163 1529,-175Q1540,-186 1554,-195Q1567,-203 1583,-208Q1598,-212 1614,-213Q1630,-214 1645,-211Q1661,-208 1676,-203Q1691,-197 1705,-189Q1718,-180 1731,-170Q1743,-160 1754,-149Q1765,-137 1775,-124Q1785,-112 1793,-98Q1802,-85 1809,-70Q1817,-56 1823,-42Q1830,-27 1836,-12Q1842,3 1848,17Q1853,32 1859,47Q1865,62 1872,77Q1879,91 1888,104Q1897,118 1908,129Q1919,141 1932,149Q1946,158 1961,164Q1976,169 1991,172Q2007,174 2023,172Q2039,171 2055,167Q2070,163 2085,156Q2099,149 2113,141Q2126,132 2139,122Q2151,112 2162,101Q2174,90 2184,78Q2195,66 2205,53Q2215,41 2224,28Q2234,15 2244,2Q2253,-11 2263,-23Q2273,-36 2284,-47Q2295,-59 2307,-69Q2319,-80 2333,-88Q2346,-97 2361,-102Q2376,-108 2392,-112Q2408,-115 2423,-115"/><path style="--i:9" class="cut" d="M-59,42Q-27,45 -11,47Q5,48 21,50Q37,51 53,52Q68,54 84,55Q100,56 116,57Q132,58 148,59Q164,60 180,61Q196,62 212,62Q228,62 244,63Q260,63 276,63Q292,62 308,62Q324,61 340,60Q356,59 372,57Q388,56 404,54Q420,52 435,49Q451,46 467,43Q482,39 498,35Q513,31 529,26Q544,21 559,15Q574,10 588,3Q603,-3 617,-10Q632,-18 645,-26Q659,-34 673,-42Q686,-51 699,-60Q713,-69 726,-78Q739,-87 752,-96Q766,-104 780,-113Q793,-121 808,-128Q822,-135 837,-140Q852,-145 868,-149Q884,-152 900,-153Q915,-154 931,-153Q947,-152 963,-148Q979,-145 993,-139Q1008,-133 1022,-125Q1036,-118 1049,-108Q1062,-99 1073,-87Q1085,-76 1095,-64Q1105,-52 1114,-38Q1123,-25 1130,-11Q1138,3 1143,18Q1149,33 1154,49Q1158,64 1163,79Q1167,95 1171,110Q1176,125 1183,140Q1189,155 1198,168Q1206,181 1218,192Q1230,203 1244,211Q1258,218 1273,222Q1289,226 1305,225Q1321,225 1336,221Q1352,217 1366,210Q1381,203 1394,194Q1407,185 1419,174Q1430,163 1440,151Q1450,138 1459,125Q1467,111 1474,97Q1481,82 1487,67Q1493,52 1497,37Q1501,22 1505,6Q1508,-10 1510,-26Q1513,-41 1514,-57Q1516,-73 1519,-89Q1521,-105 1525,-120Q1529,-136 1536,-150Q1542,-165 1551,-178Q1561,-191 1573,-201Q1586,-211 1600,-217Q1615,-224 1631,-226Q1646,-229 1662,-227Q1678,-226 1694,-222Q1709,-217 1723,-210Q1738,-203 1751,-194Q1764,-185 1775,-174Q1787,-163 1797,-151Q1808,-139 1817,-125Q1826,-112 1834,-98Q1842,-84 1848,-70Q1855,-55 1861,-40Q1867,-26 1872,-10Q1877,5 1882,20Q1887,35 1891,51Q1896,66 1902,81Q1908,96 1916,110Q1923,124 1933,136Q1943,149 1955,159Q1967,169 1982,176Q1996,184 2012,187Q2027,191 2043,191Q2059,191 2075,188Q2090,185 2105,180Q2120,174 2134,166Q2148,158 2161,149Q2174,139 2186,128Q2197,118 2208,106Q2219,94 2229,81Q2238,68 2247,55Q2256,42 2265,29Q2274,15 2282,1Q2291,-12 2299,-26Q2308,-39 2317,-52Q2327,-65 2338,-76Q2349,-88 2361,-98Q2374,-108 2388,-116Q2402,-123 2417,-128"/><path style="--i:9" class="now" d="M-59,42Q-27,45 -11,47Q5,48 21,50Q37,51 53,52Q68,54 84,55Q100,56 116,57Q132,58 148,59Q164,60 180,61Q196,62 212,62Q228,62 244,63Q260,63 276,63Q292,62 308,62Q324,61 340,60Q356,59 372,57Q388,56 404,54Q420,52 435,49Q451,46 467,43Q482,39 498,35Q513,31 529,26Q544,21 559,15Q574,10 588,3Q603,-3 617,-10Q632,-18 645,-26Q659,-34 673,-42Q686,-51 699,-60Q713,-69 726,-78Q739,-87 752,-96Q766,-104 780,-113Q793,-121 808,-128Q822,-135 837,-140Q852,-145 868,-149Q884,-152 900,-153Q915,-154 931,-153Q947,-152 963,-148Q979,-145 993,-139Q1008,-133 1022,-125Q1036,-118 1049,-108Q1062,-99 1073,-87Q1085,-76 1095,-64Q1105,-52 1114,-38Q1123,-25 1130,-11Q1138,3 1143,18Q1149,33 1154,49Q1158,64 1163,79Q1167,95 1171,110Q1176,125 1183,140Q1189,155 1198,168Q1206,181 1218,192Q1230,203 1244,211Q1258,218 1273,222Q1289,226 1305,225Q1321,225 1336,221Q1352,217 1366,210Q1381,203 1394,194Q1407,185 1419,174Q1430,163 1440,151Q1450,138 1459,125Q1467,111 1474,97Q1481,82 1487,67Q1493,52 1497,37Q1501,22 1505,6Q1508,-10 1510,-26Q1513,-41 1514,-57Q1516,-73 1519,-89Q1521,-105 1525,-120Q1529,-136 1536,-150Q1542,-165 1551,-178Q1561,-191 1573,-201Q1586,-211 1600,-217Q1615,-224 1631,-226Q1646,-229 1662,-227Q1678,-226 1694,-222Q1709,-217 1723,-210Q1738,-203 1751,-194Q1764,-185 1775,-174Q1787,-163 1797,-151Q1808,-139 1817,-125Q1826,-112 1834,-98Q1842,-84 1848,-70Q1855,-55 1861,-40Q1867,-26 1872,-10Q1877,5 1882,20Q1887,35 1891,51Q1896,66 1902,81Q1908,96 1916,110Q1923,124 1933,136Q1943,149 1955,159Q1967,169 1982,176Q1996,184 2012,187Q2027,191 2043,191Q2059,191 2075,188Q2090,185 2105,180Q2120,174 2134,166Q2148,158 2161,149Q2174,139 2186,128Q2197,118 2208,106Q2219,94 2229,81Q2238,68 2247,55Q2256,42 2265,29Q2274,15 2282,1Q2291,-12 2299,-26Q2308,-39 2317,-52Q2327,-65 2338,-76Q2349,-88 2361,-98Q2374,-108 2388,-116Q2402,-123 2417,-128"/></g></svg>
+      <p class="key">Each coloured line is a course the river has abandoned. The dark one is where it runs today.</p>
+    </section>
 
-  <!-- NEWSLETTER SECTION -->
-  <section class="section">
-    <div class="section-header">
-      <div>
-        <div class="section-label">Newsletter</div>
-        <h2>Weekly <em>intelligence</em> from the frontier.</h2>
-      </div>
-      <a href="#apply" class="section-cta">Apply to join →</a>
-    </div>
-    <div class="pending-card">
-      <div class="pending-tag">[STATUS · ACTIVE]</div>
-      <h3>The Frontier Syndicate. <em>Weekly.</em></h3>
-      <p>
-        Intelligence on the companies, capital, and technical bets shaping the next decade.
-        AI systems, private equity deal flow, sovereign infrastructure, and the operators
-        building at the intersection. Subscribe to get each dispatch first.
-      </p>
-    </div>
-  </section>
-
-  <!-- TELEGRAM / NETWORK SECTION -->
-  <section class="telegram-section" id="network">
-    <div>
-      <div class="section-label" style="color:#555;">§ Network</div>
-      <h2>The <em>private syndicate.</em><br />By invitation only.</h2>
-      <p>
-        A curated Telegram group for frontier operators, allocators, and deal-makers.
-        High-signal drops only. Access is vetted. This is not a public channel.
-        Inside: deal flow, intelligence dispatches, introductions, and the conversations
-        that do not happen in public.
-      </p>
-      <p style="margin-top:12px; font-family: var(--font-mono); font-size:11px; letter-spacing:0.06em; color:#444; text-transform:uppercase;">
-        Bankers · Financiers · Crypto Allocators · Hedge Funds · PE Operators · Founders
-      </p>
-    </div>
-    <div>
-      <div class="telegram-card">
-        <div class="telegram-card-label">[Access · Vetted]</div>
-        <h3>Request Access</h3>
-        <p>
-          The group operates at the level of the people inside it.
-          Entry is by application. Minimum criteria apply.
-        </p>
-        <a href="#apply" class="btn-telegram">
-          Apply for access →
-        </a>
-        <p class="telegram-access-note">Vetted entry · No bots · No noise</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- INTELLIGENCE / PODCAST SECTION -->
-  <section class="section" id="intelligence">
-    <div class="section-header">
-      <div>
-        <div class="section-label">Intelligence</div>
-        <h2>Long-form <em>conversations.</em></h2>
-      </div>
-      <a href="#apply" class="section-cta">Apply to join →</a>
-    </div>
-    <div class="podcast-grid">
-      <div class="podcast-content">
-        <div class="pending-tag">[TRANSMISSION · PENDING]</div>
-        <h3>The channel <em>launches soon.</em></h3>
-        <p>
-          Deep conversations with the operators, allocators, and builders
-          working at the intersection of AI systems, private equity, and
-          sovereign infrastructure. Subscribe on YouTube to catch the first
-          transmission the moment it drops.
-        </p>
-        <a href="#apply" class="btn-outline">Apply to join →</a>
-      </div>
-      <div class="podcast-visual">
-        <div class="podcast-globe">
-          <div class="podcast-globe-inner"></div>
+    <section class="banks" id="banks">
+      <h2>Two banks, one river.</h2>
+      <div class="banks-grid">
+        <div class="bank">
+          <h3>On one side, the builders</h3>
+          <p>You're building or scaling a company. Software, services, products, energy, infrastructure: the field matters less than the fact that you're doing it.</p>
+          <p>Bring the project, the real numbers and the problem you're stuck on.</p>
+          <a href="#apply" data-side="Builder">Apply as a builder</a>
         </div>
-        <span class="podcast-visual-text">@THEFRONTIERSYNDICATE</span>
+        <svg class="channel" viewBox="0 0 210 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M105-20C105 60 40 70 40 150S172 240 172 325 100 420 105 545" stroke="#86ADAB" stroke-width="22"/><path d="M105-20C105 70 62 80 62 155S150 245 150 325 104 420 105 545" stroke="#DDB65C" stroke-width="18"/><path d="M105-20C105 50 18 62 18 148S192 236 192 326 96 425 105 545" stroke="#0E2A3B" stroke-width="22"/></svg>
+        <div class="bank">
+          <h3>On the other, the capital</h3>
+          <p>You're an investor, financier, banker or family office, and you want to meet founders before everyone else does.</p>
+          <p>Bring what you back, how you decide and what you never touch.</p>
+          <a href="#apply" data-side="Capital">Apply as capital</a>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SECTORS GRID -->
-  <section class="section" id="sectors">
-    <div class="section-header">
-      <div>
-        <div class="section-label">Where we focus</div>
-        <h2>Six active <em>sectors.</em></h2>
+    <section class="word">
+      <h2>Worldwright</h2>
+      <div class="word-grid">
+        <p class="meaning">Someone who builds worlds. From <i>wright</i>, a maker who works by hand, as in shipwright. It's what we call our members.</p>
+        <ul class="tests">
+          <li>You build things that keep working when you leave the room.</li>
+          <li>You introduce people because they should know each other.</li>
+          <li>You'd rather rewrite a bad rule than wait for someone to change it.</li>
+        </ul>
       </div>
-      <span style="font-family:var(--font-mono);font-size:9px;letter-spacing:0.1em;color:var(--muted);text-transform:uppercase;align-self:flex-end;">[06 / 01]</span>
-    </div>
-    <div class="sectors-grid">
-      <div class="sector-card">
-        <div class="sector-watermark">S</div>
-        <div class="sector-num">[S.01]</div>
-        <h3>AI Systems</h3>
-        <p>Sovereign AI, proprietary data, model deployment, intelligence products, and advisory systems for enterprises and founder-led firms.</p>
-      </div>
-      <div class="sector-card">
-        <div class="sector-watermark">R</div>
-        <div class="sector-num">[S.02]</div>
-        <h3>Private Equity</h3>
-        <p>Deal origination, M&amp;A advisory, acquisition strategy, and the capital layer that funds the next infrastructure cycle.</p>
-      </div>
-      <div class="sector-card">
-        <div class="sector-watermark">E</div>
-        <div class="sector-num">[S.03]</div>
-        <h3>Infrastructure</h3>
-        <p>Sovereign infrastructure deployments, energy systems, data centre architecture, and the physical layer of the next cycle.</p>
-      </div>
-      <div class="sector-card">
-        <div class="sector-watermark">D</div>
-        <div class="sector-num">[S.04]</div>
-        <h3>Deep Tech</h3>
-        <p>Quantum, next-generation silicon, photonic compute, robotics, and the technical bets that compound over a decade.</p>
-      </div>
-      <div class="sector-card">
-        <div class="sector-watermark">Q</div>
-        <div class="sector-num">[S.05]</div>
-        <h3>Deal Networks</h3>
-        <p>High-end deal-making networks, co-investment vehicles, LP relationships, and the rooms where capital meets operators.</p>
-      </div>
-      <div class="sector-card">
-        <div class="sector-watermark">X</div>
-        <div class="sector-num">[S.06]</div>
-        <h3>Frontier X</h3>
-        <p>Longevity, collectibles, emerging markets, and the categories that sit at the edge of what institutional capital has priced in.</p>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ABOUT STRIP -->
-  <section class="about-strip">
-    <div>
-      <div class="section-label">§ About</div>
-      <h2>A private syndicate for frontier builders and backers.</h2>
-    </div>
-    <div>
-      <p>
-        <strong>The Frontier Syndicate</strong> is a private intelligence syndicate connecting investors,
-        founders, and operators around the companies and deals defining the next era.
-        Powered by Selfbuiltsystems and LNCELOT Intelligence.
-      </p>
-      <p>
-        We operate at the intersection of AI systems, private equity deal-making, and
-        sovereign infrastructure. The network is curated. Entry is vetted.
-        The intelligence is built for operators who are already in the room.
-      </p>
-      <p>
-        Jean-Jacques and the Selfbuiltsystems team have been in the room at G20 Trade Finance
-        working groups, C20 South Africa summits, Huawei Enterprise Intelligence boardrooms,
-        and private equity deal tables across three continents. This is not theory. This is
-        the intelligence layer from inside the deals.
-      </p>
-    </div>
-  </section>
+    <section class="rule" id="rule-zero">
+      <h2>Rule Zero</h2>
+      <p class="creed">The old rules are finished. We write the next ones.</p>
+      <p class="limit">That's not a licence to cut corners. Members come with real names, real projects and real numbers, and what's said in the room stays in the room.</p>
+    </section>
 
-  <!-- FOOTER -->
+    <section class="way" id="apply">
+      <div class="way-intro">
+        <h2>Apply for a seat</h2>
+        <p>Inside is a private Telegram group for introductions, deals and the conversations people don't have in public.</p>
+        <ol class="steps">
+          <li>Tell us which bank you're on and what you're working on.</li>
+          <li>Open the private group link and ask to join.</li>
+          <li>We confirm each seat by hand.</li>
+        </ol>
+      </div>
+      <div class="sheet">
+        <form id="form" novalidate>
+          <fieldset>
+            <legend>Which side are you on?</legend>
+            <div class="side">
+              <div><input type="radio" name="role" id="r1" value="Builder" checked /><label for="r1">Builder<span>I run a company or project</span></label></div>
+              <div><input type="radio" name="role" id="r2" value="Capital" /><label for="r2">Capital<span>I fund or finance them</span></label></div>
+            </div>
+          </fieldset>
+          <div class="two">
+            <div class="row"><label class="f" for="name">Full name</label><input class="field" id="name" name="name" autocomplete="name" maxlength="120" /></div>
+            <div class="row"><label class="f" for="email">Email</label><input class="field" id="email" name="email" type="email" autocomplete="email" maxlength="320" /></div>
+          </div>
+          <div class="row"><label class="f" for="type" id="type-label"></label><select class="field" id="type" name="building_type"></select></div>
+          <div class="row"><label class="f" for="stage" id="stage-label"></label><select class="field" id="stage" name="stage"></select></div>
+          <div class="row"><label class="f" for="company" id="company-label"></label><input class="field" id="company" name="company" maxlength="200" /></div>
+          <div class="row"><label class="f" for="instagram">Instagram handle (optional)</label><input class="field" id="instagram" name="instagram" maxlength="60" autocomplete="off" /></div>
+          <input class="trap" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <p class="error" id="error" role="alert"></p>
+          <button class="button" type="submit">Apply for a seat</button>
+          <p class="small">We use your details to review your application and to contact you about it.</p>
+        </form>
+        <div class="done" id="done" role="status" tabindex="-1" hidden>
+          <h3>Your application is in.</h3>
+          <p id="done-text">Open the private group and ask to join. We confirm each seat by hand, so use the same name you applied with.</p>
+          <a class="button" id="invite" href="#" target="_blank" rel="noopener noreferrer">Open the private group</a>
+          <p class="small" id="done-note">This link is for you. Please don't share it.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
   <footer>
     <div>
-      <div class="footer-logo">
-        <div class="footer-logo-icon">F</div>
-        <span>The Frontier Syndicate</span>
-      </div>
-      <p class="footer-tagline">
-        A private syndicate for frontier builders and backers, connecting investors,
-        founders, and operators around the companies defining the next era.
-      </p>
+      <p>The Riviere Syndicate</p>
+      <p class="small">Founded by <a href="https://www.jeanjacquesjansevanrensburg.com/">Jean Jacques Janse van Rensburg</a>, founder of <a href="https://www.selfbuiltsystems.com/">SelfBuiltSystems</a>.</p>
     </div>
-    <div class="footer-right">
-      <ul class="footer-links">
-        <li><a href="#apply">Apply</a></li>
-        <li><a href="#network">Network</a></li>
-        <li><a href="#sectors">Sectors</a></li>
-      </ul>
-      <p class="footer-copy">© 2026 · The Frontier Syndicate by Jean Jacques Janse van Rensburg</p>
-    </div>
-    <div class="footer-powered">
-      Powered by <a href="https://selfbuiltsystems.com" target="_blank" rel="noopener noreferrer">Selfbuiltsystems</a>
-      &amp;
-      <span>LNCELOT Intelligence</span>
-    </div>
+    <p class="small">The Riviere Syndicate is a private community. Nothing on this site is investment advice, an offer to sell a security or a request to buy one.</p>
   </footer>
 
   <script>
@@ -1153,51 +278,69 @@
         window.__fsft = ft;
       } catch (e) { window.__fsft = { id: "", landed: "", source: "direct", utm: {} }; }
     })();
-    function handleSignup(e) {
-      e.preventDefault();
-      var form = e.target, btn = form.querySelector("button"), err = form.querySelector(".field-error");
-      var val = function(n){ var el = form.querySelector('[name="' + n + '"]'); return el ? el.value.trim() : ""; };
-      var name = val("name"), email = val("email"), type = val("building_type"), stage = val("stage"), company = val("company");
-      var ig = val("instagram").replace(/^@+/, "");
-      var problem = !name ? "Add your full name." :
-        !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? "Add a valid email." :
-        !type ? "Choose what you are building." :
-        !stage ? "Choose where you are at." :
-        !company ? "Add your company or project in one line." : "";
-      err.textContent = problem;
-      if (problem) return;
 
-      var ft = window.__fsft || { utm: {} }, q = new URLSearchParams(location.search);
-      var d = new URLSearchParams();
-      d.set("name", name); d.set("email", email); d.set("building_type", type);
-      d.set("stage", stage); d.set("company", company);
-      if (ig) d.set("instagram", "@" + ig);
-      d.set("website", val("website"));
-      d.set("route", "syndicate"); d.set("source", "frontier-syndicate"); d.set("page", location.pathname);
+    var $ = function(id){ return document.getElementById(id); }, form = $("form");
+    var SIDES = {
+      Builder: {
+        type: ["What are you building?", ["Agency or service business","E-commerce or product brand","Software, SaaS or AI product","Content or personal brand","Trading or investing","Infrastructure, energy or hardware","Not building yet, exploring"]],
+        stage: ["Where are you at?", ["Idea or pre-revenue","Under $10k a month","$10k to $100k a month","$100k+ a month"]],
+        company: "Your company or project, in one line"
+      },
+      Capital: {
+        type: ["What kind of capital?", ["Angel investor","Family office","Venture or private equity fund","Bank or lender","Corporate investor","Financier or adviser"]],
+        stage: ["Typical size per deal", ["Under $100k","$100k to $1m","$1m to $10m","Over $10m","I'd rather not say yet"]],
+        company: "Your firm and what you back, in one line"
+      }
+    };
+    function side(){ return form.querySelector('[name="role"]:checked').value; }
+    function fill(sel, label, def){
+      $(label).textContent = def[0]; sel.textContent = "";
+      var first = new Option("Choose one", ""); first.disabled = first.selected = true; sel.add(first);
+      def[1].forEach(function(o){ sel.add(new Option(o, o)); });
+    }
+    function drawSide(){
+      var s = SIDES[side()];
+      fill($("type"), "type-label", s.type); fill($("stage"), "stage-label", s.stage); $("company-label").textContent = s.company;
+      clearError();
+    }
+    function clearError(){ $("error").textContent = ""; form.querySelectorAll("[aria-invalid]").forEach(function(el){ el.removeAttribute("aria-invalid"); el.removeAttribute("aria-describedby"); }); }
+    form.querySelectorAll('[name="role"]').forEach(function(r){ r.addEventListener("change", drawSide); });
+    form.addEventListener("input", clearError);
+    document.querySelectorAll("[data-side]").forEach(function(a){
+      a.addEventListener("click", function(){ var r = form.querySelector('[name="role"][value="' + a.dataset.side + '"]'); if (!r.checked) { r.checked = true; drawSide(); } });
+    });
+    drawSide();
+
+    form.addEventListener("submit", function(e){
+      e.preventDefault(); clearError();
+      var val = function(n){ return form.elements[n].value.trim(); }, builder = side() === "Builder";
+      var bad = !val("name") ? ["name", "Add your full name."] :
+        !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val("email")) ? ["email", "Add a valid email, like name@company.com."] :
+        !val("building_type") ? ["type", builder ? "Choose what you're building." : "Choose what kind of capital you bring."] :
+        !val("stage") ? ["stage", builder ? "Choose where you're at." : "Choose a typical deal size."] :
+        !val("company") ? ["company", builder ? "Describe your company or project in one line." : "Name your firm and what you back."] : null;
+      if (bad) { $("error").textContent = bad[1]; var el = $(bad[0]); el.setAttribute("aria-invalid", "true"); el.setAttribute("aria-describedby", "error"); el.focus(); return; }
+
+      var ft = window.__fsft || { utm: {} }, q = new URLSearchParams(location.search), d = new URLSearchParams();
+      ["name","email","building_type","stage","company","website"].forEach(function(n){ d.set(n, val(n)); });
+      d.set("role", side());
+      var ig = val("instagram").replace(/^@+/, ""); if (ig) d.set("instagram", "@" + ig);
+      d.set("route", "syndicate"); d.set("source", "riviere-syndicate"); d.set("page", location.pathname);
       UTM.forEach(function(k){ var v = q.get(k) || ft.utm[k]; if (v) d.set(k, v); });
       if (ft.id) { d.set("ft_id", ft.id); d.set("ft_source", ft.source); d.set("ft_landed_at", ft.landed); }
 
-      btn.disabled = true; btn.textContent = "Submitting…";
+      var btn = form.querySelector("button"); btn.disabled = true; btn.textContent = "Sending your application";
       fetch(LEAD_ENDPOINT, { method: "POST", body: d })
-        .then(function(r){ return r.json().catch(function(){ return { ok: false }; }); })
-        .catch(function(){ return { ok: false }; })
+        .then(function(r){ return r.json(); }).catch(function(){ return { ok: false }; })
         .then(function(j){
-          btn.disabled = false;
-          if (j && j.ok && j.invite) {
-            var card = document.getElementById("apply");
-            card.querySelector(".signup-apply").style.display = "none";
-            card.querySelector(".signup-invite").href = j.invite;
-            card.querySelector(".signup-success").classList.add("on");
-            card.scrollIntoView({ behavior: "smooth", block: "center" });
-          } else if (j && j.ok) {
-            btn.textContent = "Request received ✓";
-          } else {
-            btn.textContent = "Request access →";
-            err.textContent = "That did not go through. Check your connection and try again.";
-          }
+          btn.disabled = false; btn.textContent = "Apply for a seat";
+          if (!j || !j.ok) { $("error").textContent = "Your application didn't go through. Check your connection and try again."; return; }
+          if (j.invite) { $("invite").href = j.invite; }
+          else { $("invite").hidden = $("done-note").hidden = true; $("done-text").textContent = "We review every application by hand and will contact you by email."; }
+          form.hidden = true; $("done").hidden = false; $("done").focus({ preventScroll: true });
+          $("done").scrollIntoView({ block: "center" });
         });
-    }
+    });
   </script>
-
 </body>
 </html>
