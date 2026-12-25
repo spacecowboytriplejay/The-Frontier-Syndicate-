@@ -39,6 +39,11 @@
       "source": "/build",
       "destination": "/?utm_source=instagram&utm_medium=bio&utm_content=personal_ig&utm_campaign=syndicate_launch",
       "permanent": false
+    },
+    {
+      "source": "/sign",
+      "destination": "/?utm_source=seal&utm_medium=share&utm_campaign=nova_karum#sign",
+      "permanent": false
     }
   ],
   "headers": [
